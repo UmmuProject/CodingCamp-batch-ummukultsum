@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0b1221;
+  color: #e4e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.todo-container {
+  background: #1b2434;
+  padding: 2rem;
+  border-radius: 15px;
+  width: 800px;
+  max-width: 95%;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #cfd8ff;
+}
+
+.input-section {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.input-section input[type="text"],
+.input-section input[type="date"] {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px;
+  background: #101623;
+  color: #e4e8f0;
+  outline: none;
+  width: 220px;
+}
+
+.input-section input::placeholder {
+  color: #9aa2c4;
+}
+
+.input-section button {
+  background: #6c79ff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  background: #8e98ff;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-section input,
+.filter-section select {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 8px;
+  background: #101623;
+  color: #e4e8f0;
+  outline: none;
+}
+
+.btn {
+  background: #37405f;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  color: #cfd8ff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #4d5880;
+}
+
+.btn.delete {
+  background: #ff4c4c;
+  margin-bottom: 1rem;
+}
+
+.btn.delete:hover {
+  background: #ff6b6b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #101623;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  font-size: 1rem;
+}
+
+th {
+  text-transform: uppercase;
+  color: #9aa2c4;
+  font-size: 0.85rem;
+}
+
+tr:nth-child(even) {
+  background: #151b2a;
+}
+
+.no-task {
+  text-align: center;
+  color: #7682a8;
+  padding: 1rem;
+}
+
+.action-btn {
+  background: #6c79ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  transition: 0.3s;
+}
+
+.action-btn:hover {
+  background: #8e98ff;
+}
